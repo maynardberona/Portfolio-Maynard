@@ -1,0 +1,40 @@
+
+.hero {
+            background-color: #f8f9fa;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        .project-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .skills-bar {
+            background-color: #e9ecef;
+            border-radius: 25px;
+        }
+
+        .skills-bar .progress-bar {
+            border-radius: 25px;
+        }
+
+.html-color { background-color: #E34F26; }
+
+.css-color { background-color: #1572B6; }
+
+.js-color { background-color: #F7DF1E; }
+
+.bootstrap-color { background-color: #7952B3; }
+
+.php-color { background-color: #777BB4; }
+
+.mysql-color { background-color: #4479A1; }
